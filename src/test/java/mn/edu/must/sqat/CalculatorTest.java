@@ -71,6 +71,20 @@ class CalculatorTest {
     }
 
     @Test
+    @DisplayName("multiply: бүхэл тооны хязгаараас хэтрэхэд алдаа шидэх")
+    void multiplyOverflowThrows() {
+        assertThrows(ArithmeticException.class,
+                () -> calc.multiply(Integer.MAX_VALUE, 2));
+    }
+
+    @Test
+    @DisplayName("divide: бүхэл тооны хязгаараас хэтрэхэд алдаа шидэх")
+    void divideOverflowThrows() {
+        assertThrows(ArithmeticException.class,
+                () -> calc.divide(Integer.MIN_VALUE, -1));
+    }
+
+    @Test
     @DisplayName("percentOf: хувийн утгыг тооцох")
     void percentOfBasic() {
         assertEquals(25.0, calc.percentOf(1, 4));
