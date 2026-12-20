@@ -5,7 +5,7 @@ F.CSA313 — Программ хангамжийн чанарын баталга
 ## Оюутны мэдээлэл ба орчин
 
 - GitHub хэрэглэгчийн нэр: `odgerel602`
-- Бүтэн нэр: Odgerel
+- Бүтэн нэр: С. Одгэрэл
 - Оюутны код: `B232270099`
 - GitHub репозитор: <https://github.com/odgerel602/lab15gitworkflow>
 - Хувилбарын бодит гаралт: [`results/versions.txt`](results/versions.txt)
