@@ -15,7 +15,14 @@ PR #1 нь `multiply(int, int)` болон `divide(int, int)`-ийг нэмсэ�
 | 4 | Readability | `Calculator.java` | Нэршил болон Javadoc ойлгомжтой; аргууд богино, нэг л зүйлийг хийж байна. | Ашиглалтыг өөрчилсөнгүй. |
 | 5 | Security | PR diff | Гадны оролт/нууц, external I/O байхгүй. | Алдаагүй; нэмэлт өөрчлөлт шаардлагагүй. |
 | 6 | Design | `Calculator.java` | Нийтийн API нь хэт нэмэлтгүй; integer ашиглах шийдэл баримтжсан. | Overflow-ийн тогтмол behavior-ийг нэмж, бэлэн Java API ашигласан. |
-| 7 | Process | PR #1 | CI 10 тестээр ногоон байсан боловч human inline review evidence байхгүй. | AI review evidence болон засварын PR-д олдвор, хариуг хадгалсан. |
+| 7 | Process | PR #1 | CI 10 тестээр ногоон байсан. R22 болон R27 дээр 2 inline олдвор нээсэн. | Олдворуудыг author response/resolve болон засварын PR #5-ээр бүртгэсэн. |
+
+## PR #1-д бүртгэгдсэн inline review
+
+- R22, `Calculator.java`-ийн `multiply` мөрөнд integer overflow-ын олдвор нээсэн.
+- R27, `Calculator.java`-ийн `divide` мөрөнд `Integer.MIN_VALUE / -1` хязгаарын олдвор нээсэн.
+- R22 thread-д author response-бээр PR #5-д засвар хийснийг хариулсан.
+- Хоёр thread-ийг PR #5-ийн шийдвэрт холбож resolve хийсэн.
 
 ## Авторын хариу
 
